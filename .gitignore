@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.erc
+*.log
+.DS_Store
+*.bak
+*-backups/
+__snapshots__/
+
+# KiCad: lock, local settings, autosave, project history
+*.kicad_prl
+*.lck
+~*.lck
+*~
+_autosave-*
+*-save.kicad_pcb
+*-save.kicad_sch
+*-save.kicad_pro
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+fp-info-cache
+.history/
+
+# SKiDL symbol cache, rewritten on each build
+*_sklib.py

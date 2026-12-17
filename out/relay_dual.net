@@ -1,0 +1,533 @@
+(export 
+  (version "D")
+  (design
+    (source "circuit.py")
+    (date "12/17/2026 06:46 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "circuit.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "D1")
+      (value "1N4007")
+      (description "Diode")
+      (footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hGjDNJ6X07")
+        (field
+          (name "SKiDL Line") "circuit.py:109"))
+      (libsource
+        (lib "Device")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ece6d772-c680-54b9-9380-7fc72b4c8fc1"))
+    (comp
+      (ref "D2")
+      (value "1N4007")
+      (description "Diode")
+      (footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ItiFP65nR8")
+        (field
+          (name "SKiDL Line") "circuit.py:109"))
+      (libsource
+        (lib "Device")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6c9597ae-5839-59ca-a762-0211ac711e02"))
+    (comp
+      (ref "J1")
+      (value "LV_CTRL")
+      (description "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6eyx46f7FS")
+        (field
+          (name "SKiDL Line") "circuit.py:62"))
+      (libsource
+        (lib "Connector")
+        (part "Screw_Terminal_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e63dd3b2-0ee2-5b70-9756-27e2d163b51f"))
+    (comp
+      (ref "J2")
+      (value "HV_230VAC")
+      (description "Generic screw terminal, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-6-5.08_1x06_P5.08mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Generic screw terminal, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-6-5.08_1x06_P5.08mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "qAahxTrX8R")
+        (field
+          (name "SKiDL Line") "circuit.py:75"))
+      (libsource
+        (lib "Connector")
+        (part "Screw_Terminal_01x06"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f6e1ae89-c424-5d2a-9ccc-2548b2f32e8e"))
+    (comp
+      (ref "K1")
+      (value "G2RL-14-DC5")
+      (description "General Purpose Low Profile Relay SPDT Through Hole High Capacity, Omron G2RL series, 16A 250VAC")
+      (footprint "Relay_THT:Relay_SPDT_Omron_G2RL-1-E")
+      (fields
+        (field
+          (name "Description") "General Purpose Low Profile Relay SPDT Through Hole High Capacity, Omron G2RL series, 16A 250VAC")
+        (field
+          (name "Footprint") "Relay_THT:Relay_SPDT_Omron_G2RL-1-E")
+        (field
+          (name "Datasheet") "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf")
+        (field
+          (name "SKiDL Tag") "4RDAEc4OlJ")
+        (field
+          (name "SKiDL Line") "circuit.py:110"))
+      (libsource
+        (lib "Relay")
+        (part "G2RL-1-E"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "51db6665-c3e0-5034-8998-3d351d6a471b"))
+    (comp
+      (ref "K2")
+      (value "G2RL-14-DC5")
+      (description "General Purpose Low Profile Relay SPDT Through Hole High Capacity, Omron G2RL series, 16A 250VAC")
+      (footprint "Relay_THT:Relay_SPDT_Omron_G2RL-1-E")
+      (fields
+        (field
+          (name "Description") "General Purpose Low Profile Relay SPDT Through Hole High Capacity, Omron G2RL series, 16A 250VAC")
+        (field
+          (name "Footprint") "Relay_THT:Relay_SPDT_Omron_G2RL-1-E")
+        (field
+          (name "Datasheet") "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf")
+        (field
+          (name "SKiDL Tag") "r2JzoH11d2")
+        (field
+          (name "SKiDL Line") "circuit.py:110"))
+      (libsource
+        (lib "Relay")
+        (part "G2RL-1-E"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d97af4a9-f72a-5429-8fd8-76372beeb95e"))
+    (comp
+      (ref "PF1")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint ":")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint") ":")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YhQ0hkQPl4")
+        (field
+          (name "SKiDL Line") "circuit.py:136"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4caa3370-c042-5dcf-886f-07d8f663f2de"))
+    (comp
+      (ref "PF2")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint ":")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint") ":")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "SCzKFfOAPp")
+        (field
+          (name "SKiDL Line") "circuit.py:136"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f3d0823d-92bb-53cf-b0f9-c63c6c472abb"))
+    (comp
+      (ref "Q1")
+      (value "PN2222A")
+      (description "1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92")
+      (fields
+        (field
+          (name "Description") "1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92")
+        (field
+          (name "Datasheet") "https://www.onsemi.com/pub/Collateral/PN2222-D.PDF")
+        (field
+          (name "SKiDL Tag") "tE6HEmKLT_")
+        (field
+          (name "SKiDL Line") "circuit.py:101"))
+      (libsource
+        (lib "Transistor_BJT")
+        (part "PN2222A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0661f507-f468-55a4-b900-9a0affcbd720"))
+    (comp
+      (ref "Q2")
+      (value "PN2222A")
+      (description "1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92")
+      (fields
+        (field
+          (name "Description") "1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92")
+        (field
+          (name "Datasheet") "https://www.onsemi.com/pub/Collateral/PN2222-D.PDF")
+        (field
+          (name "SKiDL Tag") "jd1j48trSe")
+        (field
+          (name "SKiDL Line") "circuit.py:101"))
+      (libsource
+        (lib "Transistor_BJT")
+        (part "PN2222A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "909080e6-0b4b-5a7a-bc63-4eb38aeb8a1b"))
+    (comp
+      (ref "R1")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_k5EKww3Iy")
+        (field
+          (name "SKiDL Line") "circuit.py:100"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "bc8bd88f-d966-5d36-b7e2-0d00375fd8b1"))
+    (comp
+      (ref "R2")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "xybw9uaeDl")
+        (field
+          (name "SKiDL Line") "circuit.py:100"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f505cb6d-dbbe-5669-bf5f-a60fba1bd465")))
+  (nets
+    (net
+      (code 1)
+      (name "BASE1")
+      (class "Default")
+      (node
+        (ref "Q1")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 2)
+      (name "BASE2")
+      (class "Default")
+      (node
+        (ref "Q2")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 3)
+      (name "COIL1")
+      (class "Default")
+      (node
+        (ref "D1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "A2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 4)
+      (name "COIL2")
+      (class "Default")
+      (node
+        (ref "D2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K2")
+        (pin "A2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 5)
+      (name "COM1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "11")
+        (pintype "PASSIVE")))
+    (net
+      (code 6)
+      (name "COM2")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K2")
+        (pin "11")
+        (pintype "PASSIVE")))
+    (net
+      (code 7)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "PF1")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "Q1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 8)
+      (name "NC1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "12")
+        (pintype "PASSIVE")))
+    (net
+      (code 9)
+      (name "NC2")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K2")
+        (pin "12")
+        (pintype "PASSIVE")))
+    (net
+      (code 10)
+      (name "NO1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "14")
+        (pintype "PASSIVE")))
+    (net
+      (code 11)
+      (name "NO2")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K2")
+        (pin "14")
+        (pintype "PASSIVE")))
+    (net
+      (code 12)
+      (name "SIGN1")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 13)
+      (name "SIGN2")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 14)
+      (name "VCC")
+      (class "Default")
+      (node
+        (ref "D1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K1")
+        (pin "A1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "K2")
+        (pin "A1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "PF2")
+        (pin "1")
+        (pintype "POWER-OUT")))))
